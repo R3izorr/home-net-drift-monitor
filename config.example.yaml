@@ -1,0 +1,20 @@
+target_ranges:
+  - "192.168.1.0/24"
+
+exclude_hosts: []
+
+scan:
+  ports: "top1000"
+  timing: "T3"
+  version_detection: false
+
+allowlist:
+  macs: []
+  ips: []
+
+risk:
+  high_risk_ports: [22, 23, 445, 3389, 5900]
+  severity_threshold_email: 80
+
+report:
+  changes_only: true

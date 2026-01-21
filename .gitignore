@@ -1,0 +1,19 @@
+# Virtual env
+.venv/
+
+# Outputs
+results/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local secrets
+config.yaml
+.env

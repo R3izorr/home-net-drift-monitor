@@ -1,0 +1,13 @@
+charset-normalizer==3.4.4
+numpy==2.4.1
+pandas==2.3.3
+pillow==12.1.0
+python-dateutil==2.9.0.post0
+python-nmap==0.7.1
+pytz==2025.2
+PyYAML==6.0.3
+reportlab==4.4.9
+setuptools==80.10.1
+six==1.17.0
+tzdata==2025.3
+wheel==0.45.1
